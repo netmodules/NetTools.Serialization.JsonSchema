@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <TargetFramework>netstandard2.1</TargetFramework>
@@ -6,20 +6,23 @@
 	<GenerateDocumentationFile>true</GenerateDocumentationFile>
 	<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
 	<Authors>John Earnshaw</Authors>
-	<Company>NetModules Foundation</Company>
-	<Copyright>NetModules Foundation</Copyright>
+	<Company>NetModules Ltd</Company>
+	<Copyright>NetModules Ltd</Copyright>
+	<PackageIcon>icon.png</PackageIcon>
 	<PackageReadmeFile>README.md</PackageReadmeFile>
 	<PackageLicenseExpression>MIT</PackageLicenseExpression>
 	<PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
+	<PackageProjectUrl>https://github.com/netmodules/NetTools.Serialization.JsonSchema</PackageProjectUrl>
 	<RepositoryType>Git</RepositoryType>
 	<RepositoryUrl>https://github.com/netmodules/NetTools.Serialization.JsonSchema</RepositoryUrl>
-	<PackageTags>NewtonSoft Json.Net System.Text.Json System.Runtime.Serialization Text Runtime NetModules</PackageTags>
-    <Description>A .NET Standard 2.1 class library for generating simple JSON Schema type objects from .NET Classes. See https://json-schema.org/ for more information regarding JSON Schema.</Description>
-    <Version>1.1.29</Version>
+	<PackageTags>json;json-schema;jsonschema;schema;schema-generator;schema-validation;validation;validator;serialization;serialisation;serializer;serialiser;json.net;newtonsoft;newtonsoft.json;system.text.json;jsonform;draft-2020-12;attributes;reflection;netstandard;dotnet;csharp;nettools;netmodules</PackageTags>
+	<Description>Zero-dependency .NET Standard 2.1 library by NetModules Ltd for automatic JSON Schema (Draft 2020-12) generation and validation from .NET types, classes, and objects. Supports attribute-driven schema customization, built-in format validation, UI form hints (such as JSON Form), and serializer-agnostic Dictionary output compatible with NetTools.Serialization.Json, System.Text.Json, and Newtonsoft.Json (Json.NET) serialization and serialisation workflows.</Description>
+    <Version>1.1.30</Version>
   </PropertyGroup>
 
   <ItemGroup>
 	<None Include="..\README.md" Pack="true" PackagePath="\" />
+	<None Include="..\assets\icon.png" Pack="true" PackagePath="\" />
   </ItemGroup>
 
 </Project>
