@@ -1,11 +1,12 @@
 ![NetTools.Serialization.JsonSchema](https://raw.githubusercontent.com/netmodules/NetTools.Serialization.JsonSchema/master/assets/banner.png)
+[![NuGet](https://img.shields.io/nuget/v/NetTools.Serialization.JsonSchema.svg?style=flat-square&logo=nuget&color=004880)](https://www.nuget.org/packages/NetTools.Serialization.JsonSchema/)
+[![Downloads](https://img.shields.io/nuget/dt/NetTools.Serialization.JsonSchema.svg?style=flat-square&logo=nuget&color=0078D4)](https://www.nuget.org/packages/NetTools.Serialization.JsonSchema)
+[![Stars](https://img.shields.io/github/stars/netmodules/NetTools.Serialization.JsonSchema?style=flat-square&logo=github)](https://github.com/netmodules/NetTools.Serialization.JsonSchema)
+[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](https://tldrlegal.com/license/mit-license)
+[![Frameworks](https://img.shields.io/badge/.NET%20Standard-2.1-512BD4.svg?style=flat-square&logo=dotnet)](https://dotnet.microsoft.com/)
+[![NetModules](https://img.shields.io/badge/Organization-NetModules%20Ltd-0EA5E9.svg)](https://github.com/netmodules)
 
 # NetTools.Serialization.JsonSchema
-
-[![NuGet](https://img.shields.io/nuget/v/NetTools.Serialization.JsonSchema.svg)](https://www.nuget.org/packages/NetTools.Serialization.JsonSchema/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://tldrlegal.com/license/mit-license)
-[![.NET Standard 2.1](https://img.shields.io/badge/.NET%20Standard-2.1-512BD4.svg)](https://dotnet.microsoft.com/)
-[![NetModules Ltd](https://img.shields.io/badge/Organization-NetModules%20Ltd-0EA5E9.svg)](https://github.com/netmodules)
 
 **NetTools.Serialization.JsonSchema** is a lightweight, zero-dependency `.NET Standard 2.1` class library by [NetModules Ltd](https://netmodules.net/) for automatic JSON Schema generation from .NET objects and types, along with built-in schema validation.
 

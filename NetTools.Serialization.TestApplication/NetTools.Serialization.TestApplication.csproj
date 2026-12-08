@@ -8,8 +8,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-	<PackageReference Include="NetModules" Version="1.4.5" />
-	<PackageReference Include="NetTools.Serialization.Json" Version="1.1.44" />
+	<PackageReference Include="NetModules" Version="1.4.7" />
+	<PackageReference Include="NetTools.Serialization.Json" Version="1.1.47" />
   </ItemGroup>
 
   <ItemGroup>
