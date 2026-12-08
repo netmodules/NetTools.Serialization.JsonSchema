@@ -1,4 +1,4 @@
-![NetTools.Serialization.JsonSchema](https://raw.githubusercontent.com/netmodules/NetTools.Serialization.JsonSchema/assets/banner.png)
+![NetTools.Serialization.JsonSchema](https://raw.githubusercontent.com/netmodules/NetTools.Serialization.JsonSchema/master/assets/banner.png)
 
 # NetTools.Serialization.JsonSchema
 

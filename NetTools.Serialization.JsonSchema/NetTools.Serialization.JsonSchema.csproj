@@ -5,9 +5,9 @@
 	<LangVersion>default</LangVersion>
 	<GenerateDocumentationFile>true</GenerateDocumentationFile>
 	<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-	<Authors>John Earnshaw</Authors>
+	<Authors>John Earnshaw, NetModules Ltd</Authors>
 	<Company>NetModules Ltd</Company>
-	<Copyright>NetModules Ltd</Copyright>
+	<Copyright>John Earnshaw</Copyright>
 	<PackageIcon>icon.png</PackageIcon>
 	<PackageReadmeFile>README.md</PackageReadmeFile>
 	<PackageLicenseExpression>MIT</PackageLicenseExpression>
