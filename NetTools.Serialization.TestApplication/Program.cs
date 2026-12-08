@@ -326,14 +326,14 @@ namespace NetTools.Serialization.TestApplication
         {
             Console.WriteLine(message);
 
-#if DEBUG
-            Debug.WriteLine(message);
-#else
+//#if DEBUG
+//            Debug.WriteLine(message);
+//#else
             if (Debugger.IsAttached)
             {
                 Debugger.Log(0, "TestApplication", message + Environment.NewLine);
             }
-#endif
+//#endif
         }
     }
 

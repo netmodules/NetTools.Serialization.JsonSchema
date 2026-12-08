@@ -17,12 +17,14 @@
 	<RepositoryUrl>https://github.com/netmodules/NetTools.Serialization.JsonSchema</RepositoryUrl>
 	<PackageTags>json;json-schema;jsonschema;schema;schema-generator;schema-validation;validation;validator;serialization;serialisation;serializer;serialiser;json.net;newtonsoft;newtonsoft.json;system.text.json;jsonform;draft-2020-12;attributes;reflection;netstandard;dotnet;csharp;nettools;netmodules</PackageTags>
 	<Description>Zero-dependency .NET Standard 2.1 library by NetModules Ltd for automatic JSON Schema (Draft 2020-12) generation and validation from .NET types, classes, and objects. Supports attribute-driven schema customization, built-in format validation, UI form hints (such as JSON Form), and serializer-agnostic Dictionary output compatible with NetTools.Serialization.Json, System.Text.Json, and Newtonsoft.Json (Json.NET) serialization and serialisation workflows.</Description>
-    <Version>1.1.30</Version>
+    <Version>1.1.31</Version>
   </PropertyGroup>
 
   <ItemGroup>
+	<None Include="..\DOCUMENTATION.md" />
 	<None Include="..\README.md" Pack="true" PackagePath="\" />
 	<None Include="..\assets\icon.png" Pack="true" PackagePath="\" />
+  <None Include="..\assets\banner.png" />
   </ItemGroup>
 
 </Project>

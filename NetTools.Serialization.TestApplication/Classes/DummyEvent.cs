@@ -38,7 +38,7 @@ namespace NetTools.Serialization.TestApplication
         public Dictionary<string, EventName> TestDictionaryOfType { get; set; }
 
         [JsonSchemaRequired, JsonSchemaMinItems(1)]
-        [JsonSchemaFormat(StringFormat.FileBytes)]
+        //[JsonSchemaFormat(StringFormat.FileBytes)]
         public List<string> TestArrayOfStrings { get; set; }
 
         public List<object> TestArrayOfPrimitiveObject { get; set; }
@@ -74,7 +74,7 @@ namespace NetTools.Serialization.TestApplication
         [JsonSchemaMinMaxLength(2, 2)]
         [JsonSchemaCustom("customAttribute", "string")]
         [JsonSchemaCustom("customAttribute2", 1.2)]
-        [JsonSchemaFormat(StringFormat.FileBase64)]
+        //[JsonSchemaFormat(StringFormat.FileBase64)]
         public string TestString { get; set; }
 
         [JsonSchemaFormat(StringFormat.Base64)]
